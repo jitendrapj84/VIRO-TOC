@@ -1,0 +1,6 @@
+{
+  "name": "VIRO TOC",
+  "description": "An interactive, compliance-focused sampling calculator based on recommended audit sampling metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
